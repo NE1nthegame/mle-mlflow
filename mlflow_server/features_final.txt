@@ -1,0 +1,9 @@
+area_per_room
+is_apartment_int
+is_first_floor
+kitchen_area
+kitchen_share
+living_area
+living_share
+rooms
+total_area
