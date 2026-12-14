@@ -170,3 +170,4 @@ __pycache__/
 # Служебные файлы
 .DS_Store
 mlflow_server/catboost_info/
+data/initial_data.csv
